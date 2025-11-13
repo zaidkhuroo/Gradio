@@ -22,7 +22,7 @@ https://www.python.org/downloads/release/python-3110/
 
 ### Virtual environment
 py -3.11 -m venv venv
-.env\Scriptsctivate
+.\venv\Scripts\activate
 
 ### Install dependencies
 pip install torch --index-url https://download.pytorch.org/whl/cpu
@@ -32,7 +32,7 @@ pip install -U openai-whisper transformers sentencepiece gradio requests gTTS py
 Install from https://ffmpeg.org/download.html
 
 ## Run
-.env\Scriptsctivate
+.\venv\Scripts\activate
 python app.py
 
 Go to:
